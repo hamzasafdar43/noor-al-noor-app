@@ -1,3 +1,4 @@
+import 'package:app/app/module/view_home_screen/Cart_items.dart';
 import 'package:app/app/module/view_home_screen/navbar.dart';
 import 'package:app/utils/app_colors.dart';
 import 'package:flutter/material.dart';
@@ -24,8 +25,9 @@ class HomePage extends StatelessWidget {
 
       body: SingleChildScrollView(
         child: Container(
-          margin: const EdgeInsets.symmetric(horizontal: 0, vertical: 28),
+          margin: const EdgeInsets.symmetric(horizontal: 0, vertical: 20),
           alignment: Alignment.center,
+          // color: Colors.white,
           padding: const EdgeInsets.symmetric(horizontal: 28),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.center,
@@ -100,7 +102,7 @@ class HomePage extends StatelessWidget {
 
               // Banner Image
               Container(
-                width: double.infinity, // fill horizontal space
+                width: double.infinity,
                 height: 115,
                 decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(8),
@@ -133,6 +135,8 @@ class HomePage extends StatelessWidget {
                   ),
                 ],
               ),
+              SizedBox(height: 20),
+              Container(child: CartItems()),
             ],
           ),
         ),

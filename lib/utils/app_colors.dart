@@ -10,6 +10,8 @@ class AppColors {
   static const Color secondaryTextColor = Color(0xFF7C7C7C);
   static const Color secondaryTextColor2 = Color(0xFF181725);
   static const Color secondaryTextColor3 = Color(0xFF53B175);
+  static const Color blackColor = Colors.black;
+  static const Color cardItemAddButtonColor = Color(0xFF53B175);
 }
 
 class AppShadows {
