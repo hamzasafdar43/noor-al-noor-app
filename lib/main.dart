@@ -1,4 +1,5 @@
-import 'package:app/app/module/view_home_screen/home_page.dart';
+import 'package:app/utils/route_name.dart';
+import 'package:app/utils/routes.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -17,7 +18,8 @@ class MyApp extends StatelessWidget {
         primarySwatch: Colors.orange,
         scaffoldBackgroundColor: Colors.white,
       ),
-      home: const SafeArea(child: Scaffold(body: HomePage())),
+      initialRoute: RouteName.HomeScreen,
+      onGenerateRoute: Routes.generateRoute,
     );
   }
 }

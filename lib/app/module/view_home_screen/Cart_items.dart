@@ -1,4 +1,5 @@
 import 'package:app/utils/app_colors.dart';
+import 'package:app/utils/route_name.dart';
 import 'package:app/utils/string_data.dart';
 import 'package:flutter/material.dart';
 
@@ -79,7 +80,7 @@ class CartItems extends StatelessWidget {
                               item["price"]!,
                               style: TextStyle(
                                 fontSize: 15,
-                                color: Colors.green,
+                                color: Colors.black,
                                 fontWeight: FontWeight.bold,
                               ),
                             ),
@@ -87,7 +88,13 @@ class CartItems extends StatelessWidget {
                               height: 45.67,
                               width: 45.67,
                               child: ElevatedButton(
-                                onPressed: () {},
+                                onPressed: () {
+                                  Navigator.pushNamed(
+                                    context,
+                                    RouteName.CartItemDetail,
+                                    arguments: item,
+                                  );
+                                },
                                 style: ElevatedButton.styleFrom(
                                   backgroundColor:
                                       AppColors.cardItemAddButtonColor,
